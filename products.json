@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "Cotton T-shirt",
+        "category": "clothes",
+        "price": 1000,
+        "image": "images/shirt.webp"
+
+    },
+
+    {
+        "id": 2,
+        "name": "Denim Jeans",
+        "category": "clothes",
+        "price": 1500,
+        "image": "images/jeans.jpg"
+
+    },
+
+    {
+        "id": 3,
+        "name": "Harry Potter",
+        "category": "books", 
+        "price": 500,
+        "image":"images/book.jpg"
+
+    },
+
+    {
+        "id": 4,
+        "name": "Web Development Book",
+        "category": "books",
+        "price": 599,
+        "image": "images/webbook.jpeg"
+    },
+
+    {
+        "id": 5,
+        "name": "Running Shoes",
+        "category": "shoes",
+        "price": 2499,
+        "image": "images/shoes.webp"
+    },
+
+    {
+        "id": 6,
+        "name": "Casual Sneakers",
+        "category": "shoes",
+        "price": 1999,
+        "image": "images/sneakers.webp"
+    }
+]

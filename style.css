@@ -1,0 +1,202 @@
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h2, h3 {
+  margin-top: 20px;
+}
+
+/* Cart info */
+#cart-info {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+#buttons {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#buttons button {
+  padding: 8px 14px;
+  margin: 5px;
+  border: none;
+  background-color: #2d89ef;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#buttons button:hover {
+  background-color: #1b5fbf;
+}
+
+/* Layout */
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Product Card */
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  margin: 5px 0;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #1e7e34;
+}
+
+/* Cart Section */
+#cart {
+  margin-top: 20px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cart-item {
+  margin-bottom: 10px;
+}
+
+.cart-item button {
+  padding: 4px 8px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+/* Checkout */
+button[onclick="checkout()"] {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #ff9800;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[onclick="checkout()"]:hover {
+  background-color: #e68900;
+}
+
+#toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toast {
+  background: #222;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  min-width: 220px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.3s ease;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.toast.success {
+    background: #2e7d32;
+}
+
+.toast.error {
+    background: #c62828;
+}
+
+.bill-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+.bill-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 360px;
+    max-width: 90%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.bill-box pre {
+    white-space: pre-wrap;
+    font-family: monospace;
+    margin: 15px 0;
+}
+
+.bill-box button {
+    padding: 8px 14px;
+    border: none;
+    background: #2e7d32;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.bill-box button:first-of-type {
+    background: #2e7d32;
+    color: white;
+}
+
+.bill-box button:last-of-type {
+    background: #ddd;
+}
+

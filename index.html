@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>D-Mart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>D-Mart</h1>
+    <div id="cart-info">
+  🛒 Cart Items: <span id="cart-count">0</span>
+    </div>
+
+    <div id="buttons">
+        <button onclick="showAll()">Show All Products</button>
+        <button onclick="filterCategory('clothes')">Clothes</button>
+        <button onclick="filterCategory('books')">Books</button>
+        <button onclick="filterCategory('shoes')">Shoes</button>
+    </div>
+
+
+    <div id="products"></div>
+    <h2>Your Cart</h2>
+    <div id="cart"></div>
+    <h3>Total: ₹<span id="total-price">0</span></h3>
+    <button onclick="checkout()">Checkout</button>
+
+
+    
+    <div id="toast-container"></div> 
+
+    <div id="bill-modal" class="bill-modal">
+    <div class="bill-box">
+      <h2>Order Summary</h2>
+      <pre id="bill-text"></pre>
+      <button onclick="placeOrder()">Place Order</button>
+      <button onclick="closeBill()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
